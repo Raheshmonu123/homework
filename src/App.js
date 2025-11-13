@@ -1,8 +1,11 @@
 import React from "react";
-import Food from "./food";
+// import Food from "./food";
+import Welcome from "./Welcome";
+
 
 function App() {
-  return <Food />;
+   console.log("welcome to react js");
+  return <Welcome />;
 }
 
 export default App;
